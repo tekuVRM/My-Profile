@@ -1,0 +1,180 @@
+{
+  "settings": {
+    "name": "TEKU VENKATA RAMANA MURTY",
+    "title": "Full-Stack Software Developer",
+    "location": "India",
+    "summary": "Motivated and detail-oriented aspiring software developer with a strong foundation in full-stack development and hands-on project experience.",
+    "profileImage": "https://t4.ftcdn.net/jpg/04/31/64/75/360_F_431647519_usrbQ8Z983hTYe8zgA7t1XVc5fEtqcpa.jpg"
+  },
+  "sections": {
+    "hero": {
+      "enabled": true,
+      "ctaButtons": [
+        {
+          "text": "Get In Touch",
+          "url": "mailto:tvrmurty511@gmail.com"
+        },
+        {
+          "text": "View Resume",
+          "url": "#"
+        }
+      ]
+    },
+    "about": {
+      "enabled": true,
+      "skills": {
+        "enabled": true,
+        "title": "Technical Skills",
+        "items": [
+          "Python",
+          "Django",
+          "SQL",
+          "HTML",
+          "CSS",
+          "JavaScript",
+          "GitHub",
+          "VS Code",
+          "Postman"
+        ]
+      }
+    },
+    "experience": {
+      "enabled": true,
+      "title": "Work Experience",
+      "items": [
+        {
+          "company": "HBL POWERSYSTEMS Ltd.",
+          "position": "Production Engineer",
+          "period": "04/2021 - 04/2025",
+          "description": "Drove process optimization initiatives, led Kaizen and suggestion teams, implemented corrective actions, executed cost justification for new equipment, and provided technical support for processes. Honored with QCC Award for improving ring-making process."
+        }
+      ]
+    },
+    "projects": {
+      "enabled": true,
+      "title": "Featured Projects",
+      "items": [
+        {
+          "title": "Dynamic Resume Builder",
+          "description": "Built a complete resume preview module leveraging HTML, CSS, and JavaScript, rendering user data into structured sections. Enabled real-time font size customization, print-optimized PDF export, and secure input validation.",
+          "tags": [
+            "HTML",
+            "CSS",
+            "JavaScript",
+            "Django",
+            "SQL"
+          ],
+          "previewUrl": "#",
+          "repoUrl": "https://github.com/tekuVRM/RESUME_GENERATOR_DEV.git"
+        },
+        {
+          "title": "E-Commerce Web Application",
+          "description": "Enhanced a full-stack e-commerce web application using Python and Django, implementing user authentication, responsive UIs, and product/order management modules. Utilized SQLite for development and MySQL for production.",
+          "tags": [
+            "Python",
+            "Django",
+            "SQL",
+            "HTML",
+            "CSS",
+            "JavaScript"
+          ],
+          "previewUrl": "#",
+          "repoUrl": "https://github.com/tekuVRM/Ecommerce.git"
+        },
+        {
+          "title": "School CRM Project",
+          "description": "Engineered a scalable teacher management module using Django ORM, incorporating CRUD operations, responsive interfaces, and secure data processing. Leveraged Django Template Language for real-time data rendering and GitHub for version control.",
+          "tags": [
+            "Python",
+            "Django",
+            "SQL",
+            "HTML",
+            "CSS",
+            "GitHub"
+          ],
+          "previewUrl": "#",
+          "repoUrl": "https://github.com/tekuVRM/CRM-System.git"
+        }
+      ]
+    },
+    "education": {
+      "enabled": true,
+      "title": "Education",
+      "items": [
+        {
+          "institution": "IIIT Andhra Pradesh",
+          "degree": "B.Tech in Mechanical Engineering",
+          "period": "2015 - 2019"
+        }
+      ]
+    },
+    "achievements": {
+      "enabled": true,
+      "title": "Achievements & Certifications",
+      "items": [
+        {
+          "title": "Best Suggestion and Kaizen Award",
+          "description": "Received for driving continuous improvement and operational efficiency gain."
+        },
+        {
+          "title": "Best Productivity Appreciation Award",
+          "description": "Awarded for driving continuous improvement and operational efficiency gain."
+        },
+        {
+          "title": "QCC Award",
+          "description": "Honored for developing an improved ring-making process in the concrete pole division, leading to recognition and promotion to an In-Charge role."
+        }
+      ]
+    },
+    "contact": {
+      "enabled": true,
+      "title": "Contact",
+      "email": "tvrmurty511@gmail.com",
+      "phone": "+91-9502307342",
+      "location": "India"
+    },
+    "social": {
+      "enabled": true,
+      "items": [
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/in/teku-venkata-ramana-murty-24688238b",
+          "icon": "linkedin"
+        }
+      ]
+    }
+  },
+  "navigation": {
+    "enabled": true,
+    "items": [
+      {
+        "name": "Home",
+        "url": "/"
+      },
+      {
+        "name": "About",
+        "url": "#about"
+      },
+      {
+        "name": "Projects",
+        "url": "#projects"
+      },
+      {
+        "name": "Experience",
+        "url": "#experience"
+      },
+      {
+        "name": "Education",
+        "url": "#education"
+      },
+      {
+        "name": "Contact",
+        "url": "#contact"
+      }
+    ]
+  },
+  "footer": {
+    "enabled": true,
+    "copyright": "© 2025 TEKU VENKATA RAMANA MURTY. All rights reserved."
+  }
+}
